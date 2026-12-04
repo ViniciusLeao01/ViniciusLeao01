@@ -1,12 +1,12 @@
 # Olá, eu sou Vinícius Leão
 
-**Estudante de Ciência de Dados | Analista de Dados Júnior**
+**Estudante de Ciência de Dados | Estagiario em Desenvolvimento**
 
 Sou formado em **Análise e Desenvolvimento de Sistemas** e atualmente estudante de **Ciência de Dados**.
 
 Tenho interesse em tecnologia, análise de dados e Business Intelligence. Busco transformar dados em informações relevantes para apoiar a tomada de decisões e solucionar problemas de forma estruturada.
 
-Atualmente, estou construindo minha carreira na área de **Dados**, buscando uma oportunidade como **Analista de Dados Júnior** para aplicar meus conhecimentos, desenvolver novas habilidades e contribuir com projetos e equipes.
+Atualmente, estou construindo minha carreira na área de **Dados**, como **Estagiario em Desenvolvimento** onde aplico meus conhecimentos, desenvolver novas habilidades e contribuir com projetos e equipes.
 
 ## Sobre mim
 
