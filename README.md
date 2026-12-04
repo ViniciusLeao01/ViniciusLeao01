@@ -73,10 +73,6 @@ Concluído
 * Prompt Engineering
 * Inteligência Artificial
 
-## Objetivo profissional
-
-Busco uma oportunidade na área de **Dados**, especialmente como **Analista de Dados Júnior**, onde possa aplicar meus conhecimentos em Python, SQL, Power BI e Excel, desenvolver novas competências e contribuir para projetos orientados por dados.
-
 ## Contato
 
 LinkedIn: https://www.linkedin.com/in/vinicius-le%C3%A3o-ramos-09361624b/
